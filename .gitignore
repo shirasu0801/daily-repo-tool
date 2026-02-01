@@ -1,0 +1,27 @@
+# バイナリファイル
+*.exe
+daily-repo-tool
+
+# データベースファイル
+*.db
+*.db-shm
+*.db-wal
+
+# Go関連
+*.test
+*.out
+vendor/
+
+# IDE関連
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS関連
+.DS_Store
+Thumbs.db
+
+# ログファイル
+*.log
